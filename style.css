@@ -1,0 +1,20 @@
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:#0f1115;color:#e9eef5}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#141824;position:sticky;top:0;border-bottom:1px solid #222838}
+h1{margin:0;font-size:18px;letter-spacing:.5px}
+.toggles label{margin-right:12px;font-size:14px}
+main{padding:16px}
+.mode-picker{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.mode-picker button{padding:10px 14px;border-radius:12px;border:1px solid #2b3246;background:#1a1f2e;color:#dfe7ff;cursor:pointer}
+.mode-picker button:hover{filter:brightness(1.1)}
+.screen{display:grid;gap:12px}
+.card{display:grid;gap:8px;justify-items:center;align-items:center;background:#141a29;border:1px solid #23304a;border-radius:16px;min-height:220px;padding:20px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.prompt{font-size:72px;line-height:1.1;letter-spacing:2px}
+.answer{font-size:28px;opacity:.9}
+.hidden{display:none}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}
+.controls input[type=text]{padding:10px 12px;border-radius:10px;border:1px solid #2b3246;background:#0f1320;color:#fff;font-size:16px;min-width:240px}
+.controls button{padding:10px 14px;border-radius:12px;border:1px solid #2b3246;background:#1a1f2e;color:#dfe7ff;cursor:pointer}
+.badge{background:#0f1320;border:1px solid #2b3246;padding:6px 10px;border-radius:999px;font-size:12px}
+.feedback{font-size:14px;min-height:20px}
+footer{padding:10px 16px;color:#96a0b8}
+.small{font-size:12px;color:#96a0b8}

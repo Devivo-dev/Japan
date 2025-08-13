@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kana Study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Kana Study</h1>
+  <div class="toggles">
+    <label><input type="checkbox" id="hiraganaToggle" checked> Hiragana</label>
+    <label><input type="checkbox" id="katakanaToggle" checked> Katakana</label>
+  </div>
+</header>
+
+<main>
+  <nav class="mode-picker">
+    <button id="flashcardsBtn">Картки</button>
+    <button id="writingBtn">Писемність</button>
+    <button id="challengeBtn">Виклик</button>
+  </nav>
+
+  <section id="screen" class="screen">
+    <div class="card" id="card">
+      <div class="prompt" id="prompt">Натисни режим</div>
+      <div class="answer hidden" id="answer"></div>
+    </div>
+
+    <div class="controls" id="controls">
+      <!-- Dynamic controls go here -->
+    </div>
+  </section>
+</main>
+
+<footer>
+  <small>Збереження прогресу локально. Дані: базові 46 символів кожного алфавіту.</small>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
